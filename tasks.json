@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Ажиллуулах",
+    "type": "shell",
+    "command": "g++ -std=c++11 main.cpp -o island.exe -static -lopengl32 -lglu32 -lgdi32 -luser32; if ($?) { .\\island.exe }",
+    "group": { "kind": "build", "isDefault": true },
+    "problemMatcher": ["$gcc"]
+  }]
+}

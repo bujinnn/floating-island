@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(FloatingIsland CXX)
+set(CMAKE_CXX_STANDARD 11)
+add_executable(FloatingIsland main.cpp)
+if(MSVC)
+    target_compile_options(FloatingIsland PRIVATE /utf-8)
+endif()
+target_link_libraries(FloatingIsland opengl32 glu32)
